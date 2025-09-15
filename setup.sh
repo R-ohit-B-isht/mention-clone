@@ -81,7 +81,7 @@ print_status "Setting up frontend..."
 cd mentions-frontend
 
 print_status "Installing frontend dependencies..."
-npm install
+yarn 
 print_success "Frontend dependencies installed"
 
 
