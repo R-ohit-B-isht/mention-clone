@@ -1,0 +1,39 @@
+{
+  "name": "Mentions.so Clone - AI Brand Monitoring",
+  "short_name": "Mentions",
+  "description": "AI-powered brand monitoring across multiple language models with offline capabilities",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait-primary",
+  "categories": ["business", "productivity", "utilities"],
+  
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  
+  "shortcuts": [
+    {
+      "name": "Create Prompt",
+      "url": "/prompts/new",
+      "icons": [{ "src": "/icons/shortcut-prompt.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Analytics",
+      "url": "/analytics",
+      "icons": [{ "src": "/icons/shortcut-analytics.png", "sizes": "96x96" }]
+    }
+  ]
+}

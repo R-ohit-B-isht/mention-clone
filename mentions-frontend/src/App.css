@@ -1,0 +1,194 @@
+/* Force complete black theme globally */
+* {
+  color-scheme: dark;
+}
+
+html {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Override any remaining light theme elements */
+.bg-white { 
+  background-color: #000000 !important; 
+}
+
+.bg-zinc-50 { 
+  background-color: #000000 !important; 
+}
+
+.bg-zinc-100 { 
+  background-color: #111111 !important; 
+}
+
+.bg-zinc-200 { 
+  background-color: #222222 !important; 
+}
+
+.bg-zinc-800 { 
+  background-color: #111111 !important; 
+}
+
+.bg-zinc-900 { 
+  background-color: #000000 !important; 
+}
+
+.bg-zinc-950 { 
+  background-color: #000000 !important; 
+}
+
+.text-zinc-950 { 
+  color: #ffffff !important; 
+}
+
+.text-zinc-900 { 
+  color: #ffffff !important; 
+}
+
+.text-zinc-800 { 
+  color: #cccccc !important; 
+}
+
+.text-zinc-500 { 
+  color: #888888 !important; 
+}
+
+.text-zinc-400 { 
+  color: #aaaaaa !important; 
+}
+
+.text-zinc-300 { 
+  color: #cccccc !important; 
+}
+
+.text-zinc-200 { 
+  color: #eeeeee !important; 
+}
+
+.text-zinc-100 { 
+  color: #ffffff !important; 
+}
+
+.text-zinc-50 { 
+  color: #ffffff !important; 
+}
+
+.border-zinc-200 { 
+  border-color: #333333 !important; 
+}
+
+.border-zinc-300 { 
+  border-color: #444444 !important; 
+}
+
+.border-zinc-800 { 
+  border-color: #333333 !important; 
+}
+
+/* Ensure proper contrast for all text elements */
+body {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Force black theme on all components */
+[data-theme="light"] {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Card and component backgrounds */
+.bg-card {
+  background-color: #000000 !important;
+}
+
+.bg-background {
+  background-color: #000000 !important;
+}
+
+.bg-muted {
+  background-color: #111111 !important;
+}
+
+.bg-popover {
+  background-color: #000000 !important;
+}
+
+/* Input and form elements */
+input, textarea, select {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+  border-color: #333333 !important;
+}
+
+/* Button overrides */
+button {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+  border-color: #333333 !important;
+}
+
+button:hover {
+  background-color: #222222 !important;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  background-color: #000000;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #111111;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #333333;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #444444;
+}
+
+#root {
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}

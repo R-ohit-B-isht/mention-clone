@@ -1,0 +1,98 @@
+/* High Contrast Mode */
+.high-contrast {
+  --bg-primary: #000000;
+  --bg-secondary: #1a1a1a;
+  --text-primary: #ffffff;
+  --text-secondary: #e0e0e0;
+  --border-color: #ffffff;
+  --accent-color: #ffff00;
+}
+
+.high-contrast .bg-gray-900 {
+  background-color: #000000 !important;
+}
+
+.high-contrast .bg-gray-800 {
+  background-color: var(--bg-secondary) !important;
+}
+
+.high-contrast .text-gray-400,
+.high-contrast .text-gray-300 {
+  color: var(--text-secondary) !important;
+}
+
+.high-contrast .border-gray-700,
+.high-contrast .border-gray-800 {
+  border-color: var(--border-color) !important;
+}
+
+.high-contrast .bg-violet-600 {
+  background-color: var(--accent-color) !important;
+  color: var(--bg-primary) !important;
+}
+
+/* Reduced Motion */
+.reduced-motion *,
+.reduced-motion *::before,
+.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Font Size Adjustments */
+[data-font-size="large"] {
+  font-size: 1.125rem;
+}
+
+[data-font-size="large"] .text-sm {
+  font-size: 1rem;
+}
+
+[data-font-size="large"] .text-xs {
+  font-size: 0.875rem;
+}
+
+[data-font-size="extra-large"] {
+  font-size: 1.25rem;
+}
+
+[data-font-size="extra-large"] .text-sm {
+  font-size: 1.125rem;
+}
+
+[data-font-size="extra-large"] .text-xs {
+  font-size: 1rem;
+}
+
+/* Focus Indicators */
+.focus-visible:focus {
+  outline: 2px solid #8b5cf6;
+  outline-offset: 2px;
+}
+
+/* Touch Targets */
+@media (pointer: coarse) {
+  button,
+  [role="button"],
+  input,
+  select,
+  textarea {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Screen Reader Only */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
