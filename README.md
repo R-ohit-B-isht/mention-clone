@@ -256,3 +256,6 @@ After setup, you can:
 5. Configure custom monitoring prompts
 
 Happy monitoring! 🚀
+
+---
+*Last updated: February 2026*
